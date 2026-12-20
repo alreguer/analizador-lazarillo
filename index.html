@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Analizador del Lazarillo de Tormes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="contador.js" defer></script>
+  </head>
+  <body>
+    <main class="contenedor">
+      <h1>Analizador del Lazarillo de Tormes</h1>
+      <p id="estado" class="estado" role="status" aria-live="polite">
+        Cargando y analizando el texto…
+      </p>
+
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Indicador</th>
+              <th scope="col">Cantidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Número total de palabras</th>
+              <td id="total-palabras">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Número total de vocales</th>
+              <td id="total-vocales">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Número total de consonantes</th>
+              <td id="total-consonantes">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Apariciones de “Lázaro”</th>
+              <td id="apariciones-lazaro">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Apariciones de “ciego”</th>
+              <td id="apariciones-ciego">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Apariciones de “clérigo”</th>
+              <td id="apariciones-clerigo">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Apariciones de “arcipreste”</th>
+              <td id="apariciones-arcipreste">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Apariciones de “mi mujer”</th>
+              <td id="apariciones-mi-mujer">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>
